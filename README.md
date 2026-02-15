@@ -1,6 +1,6 @@
 # ProductSignals API
 
-Product reliability analysis API based on publicly available signals (Trustpilot, Reddit, ArnaqueOuFiable, Gridinsoft).
+Product reliability analysis API based on publicly available signals.
 
 Signals only. No verdicts. No guarantees. No advice.
 
